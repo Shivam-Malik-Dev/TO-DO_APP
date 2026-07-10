@@ -1,4 +1,4 @@
-# node-todo-cicd
+# node-todo-app
 
 Run these commands:
 
@@ -13,7 +13,7 @@ Run these commands:
 
 `node app.js`
 
-or Run by docker compose
 
-test
+
+
 
